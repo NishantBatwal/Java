@@ -1,0 +1,6 @@
+com\techforge\productapi\model\Product.class
+com\techforge\productapi\service\ProductService.class
+com\techforge\productapi\dto\ProductRequest.class
+com\techforge\productapi\repository\ProductRepository.class
+com\techforge\productapi\ProductApiApplication.class
+com\techforge\productapi\controller\ProductController.class
