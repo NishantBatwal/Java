@@ -1,0 +1,6 @@
+com\techforge\studentapi\dto\VehicleRequest.class
+com\techforge\studentapi\model\Vehicle.class
+com\techforge\studentapi\service\VehicleService.class
+com\techforge\studentapi\StudentApiApplication.class
+com\techforge\studentapi\controller\VehicleController.class
+com\techforge\studentapi\repository\VehicleRepository.class
